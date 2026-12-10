@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#101713"/>
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="#1B2520" stroke="#B8F36D" stroke-width="4"/>
+  <rect x="26" y="54" width="12" height="20" rx="3" fill="#B8F36D"/>
+  <rect x="90" y="54" width="12" height="20" rx="3" fill="#B8F36D"/>
+  <rect x="38" y="48" width="10" height="32" rx="3" fill="#B8F36D"/>
+  <rect x="80" y="48" width="10" height="32" rx="3" fill="#B8F36D"/>
+  <rect x="48" y="60" width="32" height="8" rx="3" fill="#F2F5F2"/>
+  <text x="64" y="104" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#B8F36D">FIT90</text>
+</svg>
